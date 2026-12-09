@@ -6,7 +6,7 @@
   <!-- 1. Primary Homepage -->
   <url>
     <loc>https://proloansindia.com/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en-IN" href="https://proloansindia.com/"/>
@@ -21,7 +21,7 @@
   <!-- 2. Professional Loan (Doctor Loans, CA Loans & OD) -->
   <url>
     <loc>https://proloansindia.com/doctor-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -34,7 +34,7 @@
   <!-- 3. MSME & Unsecured Business Loans -->
   <url>
     <loc>https://proloansindia.com/business-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -47,7 +47,7 @@
   <!-- 4. Home Loans & Balance Transfer -->
   <url>
     <loc>https://proloansindia.com/home-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -60,7 +60,7 @@
   <!-- 5. Loan Against Property (LAP / Mortgage) -->
   <url>
     <loc>https://proloansindia.com/lap-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -73,7 +73,7 @@
   <!-- 6. Instant Personal Loans -->
   <url>
     <loc>https://proloansindia.com/personal-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -86,7 +86,7 @@
   <!-- 7. Working Capital & Cash Credit (CC/OD) -->
   <url>
     <loc>https://proloansindia.com/working-capital.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -99,7 +99,7 @@
   <!-- 8. CGTMSE / MSME Scheme -->
   <url>
     <loc>https://proloansindia.com/cgtmse-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -112,7 +112,7 @@
   <!-- 9. Commercial Machinery & Equipment Loan -->
   <url>
     <loc>https://proloansindia.com/machinery-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -125,7 +125,7 @@
   <!-- 10. New & Used Car Vehicle Loan -->
   <url>
     <loc>https://proloansindia.com/car-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -138,7 +138,7 @@
   <!-- 11. Domestic & International Education Loans -->
   <url>
     <loc>https://proloansindia.com/education-loan.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -154,34 +154,32 @@
 
 
 
+
+  <!-- 12. Financial Insights & Loan Guides Blog -->
+  <url>
+    <loc>https://proloansindia.com/blog.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://proloansindia.com/assets/banners/blog-clean.jpg</image:loc>
+      <image:title>Proloan India Loan Guides, CIBIL Score &amp; Tax Deductions Blog</image:title>
+      <image:caption>Expert borrowing guides on Home Loan tax benefits, CIBIL score 750+, LAP vs Personal Loan, LRD, and Balance Transfer</image:caption>
+    </image:image>
+  </url>
+
   <!-- 18. HTML Sitemap Index -->
   <url>
     <loc>https://proloansindia.com/sitemap.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
-  </url>
-
-  <!-- 19. Generative AI Engine Documentation (GEO) -->
-  <url>
-    <loc>https://proloansindia.com/llms.txt</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- 20. Comprehensive Generative AI Documentation -->
-  <url>
-    <loc>https://proloansindia.com/llms-full.txt</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.65</priority>
   </url>
 
   <!-- Privacy Policy -->
   <url>
     <loc>https://proloansindia.com/privacy.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -189,7 +187,7 @@
   <!-- Terms and Conditions -->
   <url>
     <loc>https://proloansindia.com/terms.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -744,7 +744,7 @@
 
           </a>
 
-          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" onclick="switchPage('blog')" href="#blog">Blogs</a>
+          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" href="/blog.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('blog');return false;}">Blogs</a>
 
           <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" onclick="switchPage('contact')" href="#contact">Contact Us</a>
 
@@ -2670,7 +2670,7 @@
 
               <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('about')" href="#about"><span class="material-symbols-outlined text-sm text-slate-400">corporate_fare</span> About ProLoan India</a></li>
 
-              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('blog')" href="#blog"><span class="material-symbols-outlined text-sm text-slate-400">article</span> Financial Insights</a></li>
+              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" href="/blog.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('blog');return false;}"><span class="material-symbols-outlined text-sm text-slate-400">article</span> Financial Insights</a></li>
 
               <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('contact')" href="#contact"><span class="material-symbols-outlined text-sm text-slate-400">support_agent</span> Contact Us</a></li>
 
@@ -5051,6 +5051,6 @@
   </script>
 
 
-  <script src="assets/main.min.js?v=20261130_bofu_v1" defer></script>
+  <script src="assets/main.min.js?v=20261209_blog_v1" defer></script>
 </body>
 </html>
