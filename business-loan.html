@@ -732,9 +732,9 @@
 
           <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" onclick="switchPage('home')" href="#home">Home</a>
 
-          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" onclick="switchPage('about')" href="#about">About Us</a>
+          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" href="/about.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('about');return false;}">About Us</a>
 
-          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" onclick="switchPage('careers')" href="#careers">Careers</a>
+          <a class="hover:text-[#1565C0] transition-colors cursor-pointer py-1" href="/careers.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('careers');return false;}">Careers</a>
 
           <a class="text-[#1565C0] hover:text-[#0D47A1] font-bold transition-colors cursor-pointer py-1 flex items-center gap-1.5" onclick="switchPage('track')" href="#track">
 
@@ -2666,9 +2666,9 @@
 
               <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('track')" href="#track"><span class="material-symbols-outlined text-sm text-[#1565C0]">travel_explore</span> Track Loan Status</a></li>
 
-              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('careers')" href="#careers"><span class="material-symbols-outlined text-sm text-[#F26522]">work</span> Careers</a></li>
+              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" href="/careers.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('careers');return false;}"><span class="material-symbols-outlined text-sm text-[#F26522]">work</span> Careers</a></li>
 
-              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" onclick="switchPage('about')" href="#about"><span class="material-symbols-outlined text-sm text-slate-400">corporate_fare</span> About ProLoan India</a></li>
+              <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" href="/about.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('about');return false;}"><span class="material-symbols-outlined text-sm text-slate-400">corporate_fare</span> About ProLoan India</a></li>
 
               <li><a class="hover:text-[#F26522] transition-colors cursor-pointer flex items-center gap-1.5" href="/blog.html" onclick="if(window.location.pathname==='/'||window.location.pathname==='/index.html'){switchPage('blog');return false;}"><span class="material-symbols-outlined text-sm text-slate-400">article</span> Financial Insights</a></li>
 
@@ -5051,6 +5051,6 @@
   </script>
 
 
-  <script src="assets/main.min.js?v=20261209_blog_v1" defer></script>
+  <script src="assets/main.min.js?v=20261209_careers_v1" defer></script>
 </body>
 </html>

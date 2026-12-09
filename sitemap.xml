@@ -168,6 +168,28 @@
     </image:image>
   </url>
 
+
+  <!-- 13. Careers & Loan/Banking Jobs -->
+  <url>
+    <loc>https://proloansindia.com/careers.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://proloansindia.com/assets/banners/careers-clean.jpg</image:loc>
+      <image:title>Loan &amp; Banking Jobs in Ghaziabad &amp; Delhi NCR — Proloan India Careers</image:title>
+      <image:caption>Hiring Loan Sales Officers, Relationship Managers, Operations Executives &amp; DSA Partners in Ghaziabad</image:caption>
+    </image:image>
+  </url>
+
+  <!-- 14. About Proloan India -->
+  <url>
+    <loc>https://proloansindia.com/about.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
   <!-- 18. HTML Sitemap Index -->
   <url>
     <loc>https://proloansindia.com/sitemap.html</loc>

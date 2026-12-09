@@ -7,4 +7,9 @@
 /blog             /blog.html        301
 /blogs            /blog.html        301
 /blog/            /blog.html        301
+/about            /about.html       301
+/about-us         /about.html       301
+/careers          /careers.html     301
+/career           /careers.html     301
+/jobs             /careers.html     301
 /*                /index.html       200
